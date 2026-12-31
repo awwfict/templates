@@ -1,1 +1,38 @@
-
+# окружение
+.venv/
+venv/
+env/
+#──── ୨୧ ────
+# секреты
+.env
+.env.local
+.env.*.local
+security/.env
+security/.env.local
+security/.env.*.local
+#──── ୨୧ ────
+# бд
+*.db
+*.sqlite
+*.sqlite3
+#──── ୨୧ ────
+# кеш
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+#──── ୨୧ ────
+# логи
+*.log
+logs/
+#──── ୨୧ ────
+# айде 
+.idea/
+.vscode/
+vscode/
+*.swp
+*.swo
+#──── ୨୧ ────
+# макосовские штуки
+.DS_Store
+Thumbs.db
